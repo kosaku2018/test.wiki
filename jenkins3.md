@@ -63,3 +63,5 @@ Finished: SUCCESS　＜＝　ジョブ自体は成功、青ランプ　
 
 ```
 
+kagglers
+https://www.rco.recruit.co.jp/career/engineer/blog/kaggle_by_novice_engineer/
