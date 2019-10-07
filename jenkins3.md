@@ -1,5 +1,5 @@
 
-###Jenkins の実行ユーザを変更する、実行ユーザは１個だけ？、グループ可能？
+### Jenkins の実行ユーザを変更する、実行ユーザは１個だけ？、グループ可能？
 
 ```
 #実行ユーザ変更 USER01を設定
@@ -12,10 +12,10 @@ chown -R USER01: /var/lib/jenkins /var/log/jenkins /var/cache/jenkins
 
 ```
 
-###jenkisn shellエラー判定
+### jenkisn shellエラー判定
 ジョブでshell呼び出し　エラーの場合は、shellのエラーが返ってくるので、それ判定、ジョブがエラーになる
 
-####例１　ジョブ try 〜catch無し
+#### 例１　ジョブ try 〜catch無し
 ```groovy:pipeline
 node('s5658') {
     stage 'test robot exec'
@@ -34,7 +34,7 @@ Finished: FAILURE　　　＜＝　ジョブ自体が失敗、赤ランプ　シ
 
 ```
 
-####例２　ジョブ try 〜catch有り
+#### 例２　ジョブ try 〜catch有り
 
 try 〜catchでくくるとジョブ自体は成功、エラーはシェル戻り値で判定する
 
